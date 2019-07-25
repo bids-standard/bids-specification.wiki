@@ -63,6 +63,7 @@ your name is not listed, please add it.
 -   Michael Hanke 📖🤔🔧🐛📢
 -   Michael P. Harms 📖⚠️🔧
 -   Richard N. Henson 📖
+-   Peer Herholz 💬📖👀🔧✅📢
 -   Dora Hermes 📖💻✅🔍🤔
 -   Katja Heuer 🔧
 -   Chris Holdgraf 📖🤔
@@ -90,6 +91,7 @@ your name is not listed, please add it.
 -   Thomas E. Nichols 📖📢🔧
 -   Dylan Nielson 📖💻🔧
 -   Guiomar Niso 📖💡📢
+-   Michael P. Notter 💬📝✅📢📖
 -   Robert Oostenveld 📖🔧📢💡✅⚠️🤔
 -   Dimitri Papadopoulos Orfanos 📖💡🤔💬
 -   Patrick Park 📖💡💬
