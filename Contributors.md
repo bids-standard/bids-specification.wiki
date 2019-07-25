@@ -79,7 +79,7 @@ your name is not listed, please add it.
 -   Vladimir Litvak 📖
 -   Dan Lurie 🤔📖🔧🔌💻💬
 -   Camille Maumet 📖
--   Christopher J. Markiewicz 💬📖💻
+-   Christopher J. Markiewicz 💬🐛💻📖🎨💡🤔🔌👀🔧📢
 -   Jeremy Moreau 📖💡
 -   Zachary Michael 📖
 -   Ezequiel Mikulan 📖💻
