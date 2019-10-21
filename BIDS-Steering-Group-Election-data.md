@@ -1,0 +1,1 @@
+Please find in this wiki the raw voter data and code used to generate the results of the BIDS Steering Group election. 
