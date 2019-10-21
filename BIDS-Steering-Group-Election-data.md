@@ -1,5 +1,6 @@
-Please find in this [gist](https://gist.github.com/franklin-feingold/40fdf8bcb7587651688d14bbba545490):
+Please find in this wiki:
 - the raw voter data
 - code 
+- HTML of the pre-rendered code reading out the process
 
 used to generate the results of the BIDS Steering Group election. 
