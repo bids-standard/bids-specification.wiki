@@ -3,4 +3,4 @@ Please find in this wiki:
 - code 
 - HTML of the pre-rendered code reading out the process
 
-used to generate the results of the BIDS Steering Group election. 
+This information was used to generate the results of the BIDS Steering Group election. 
