@@ -82,6 +82,7 @@ your name is not listed, please add it.
 -   Christopher J. Honey 📖
 -   Jean-Christophe Houde 📖
 -   International Neuroinformatics Coordinating Facility 💵📋
+-   Andrew Janke 📖💻
 -   Mainak Jas 📖💻
 -   David Keator 📖
 -   James Kent 💬💻
