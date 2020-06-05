@@ -85,6 +85,7 @@ your name is not listed, please add it.
 -   International Neuroinformatics Coordinating Facility 💵📋
 -   Andrew Janke 📖💻
 -   Mainak Jas 📖💻
+-   Alexander Jones 💻🐛
 -   David Keator 📖
 -   James Kent 💬💻
 -   Gregory Kiar 📖💻🎨🔧
@@ -121,7 +122,7 @@ your name is not listed, please add it.
 -   Patrick Park 📖💡💬
 -   Dianne Patterson 📖
 -   John Pellman 📖
--   Cyril Pernet 💬📖💡📋
+-   Cyril Pernet 💬📝📖🎨💡📋🤔📢
 -   Franco Pestilli 📖💻🎨💡🤔👀🔧
 -   Natalia Petridou 📖
 -   Dmitry Petrov 📖💻
@@ -130,10 +131,13 @@ your name is not listed, please add it.
 -   Andrea Pigorini 📖
 -   Russell A. Poldrack 📖🔍📢
 -   Jean-Baptiste Poline 📖📢🤔🎨
+-   Wouter V. Potters 📖
 -   Nader Pouratian 📖
 -   Pradeep Reddy Raamana 💻🔧
 -   Vasudev Raguram 💻🎨📖🔧
 -   Nick F. Ramsey 📖
+-   Kay Robbins 💻📖🐛
+-   Alex Rockhill 📖🔧
 -   Ariel Rokem 📖
 -   Matt Sanderson 📖💻
 -   Gunnar Schaefer 📖
@@ -143,6 +147,7 @@ your name is not listed, please add it.
 -   Nicole C. Swann 📖
 -   François Tadel 📖🔌💡
 -   Roberto Toro 🔧
+-   Sébastien Tourbier 🤔👀📢
 -   William Triplett 📖
 -   Jessica A. Turner 📖
 -   Bradley Voytek 📖
@@ -153,4 +158,3 @@ your name is not listed, please add it.
 -   Gaël Varoquaux 📖
 -   Tal Yarkoni 💻📖🤔🔍🔌👀📢🐛🎨
 -   Lyuba Zehl 📖
--   Sébastien Tourbier 🤔👀📢
