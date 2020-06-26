@@ -155,6 +155,7 @@ your name is not listed, please add it.
 -   Joseph Wexler 📖💡
 -   Kirstie Whitaker 📖💡🔍🤔📢💬
 -   Jonathan Winawer 📖
+-   Max A. van den Boom 💻👀📖
 -   Gaël Varoquaux 📖
 -   Tal Yarkoni 💻📖🤔🔍🔌👀📢🐛🎨
 -   Lyuba Zehl 📖
