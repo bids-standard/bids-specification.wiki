@@ -3,29 +3,35 @@ This wiki is used for capturing contributors since the latest release. This list
 # Appendix I: Contributors
 
 Legend (source:
-[https://github.com/kentcdodds/all-contributors](https://github.com/kentcdodds/all-contributors))
+[allcontributors.org/docs/en/emoji-key](allcontributors.org/docs/en/emoji-key))
 
-| Emoji | Represents                                                                  |
-|:------|:----------------------------------------------------------------------------|
-| 💬    | Answering Questions (on the mailing list, NeuroStars, GitHub, or in person) |
+| Emoji | Represents                                                                        |
+|:------|:----------------------------------------------------------------------------------|
+| 💬    | Answering Questions (on the mailing list, NeuroStars, GitHub, or in person, etc.) |
 | 🐛    | Bug reports                                                                 |
 | 📝    | Blogposts                                                                   |
 | 💻    | Code                                                                        |
-| 📖    | Documentation and specification                                             |
+| 🖋    | Content (separate from Blogposts, for example Website news)                       |
+| 📖    | Documentation and specification                                                   |
+| 🔣    | Data (example datasets)                                                           |
 | 🎨    | Design                                                                      |
-| 💡    | Examples                                                                    |
+| 💡    | Examples (for example datasets, use `Data`)                                       |
 | 📋    | Event Organizers                                                            |
 | 💵    | Financial Support                                                           |
 | 🔍    | Funding/Grant Finders                                                       |
 | 🤔    | Ideas & Planning                                                            |
-| 🚇    | Infrastructure (Hosting, Build-Tools, etc)                                  |
+| 🚇    | Infrastructure (hosting, build-tools, etc.)                                       |
+| 🚧    | Maintenance of the BIDS standard                                                  |
+| 🧑‍🏫 | Mentoring new contributors                                                        |
 | 🔌    | Plugin/utility libraries                                                    |
+ | 📆    | Project management                                                                |
 | 👀    | Reviewed Pull Requests                                                      |
 | 🔧    | Tools                                                                       |
 | 🌍    | Translation                                                                 |
 | ⚠️    | Tests                                                                       |
 | ✅     | Tutorials                                                                   |
 | 📢    | Talks                                                                       |
+| 📓    | User testing (of new features, tools, etc.)                                       |
 | 📹    | Videos                                                                      |
 
 The following individuals have contributed to the Brain Imaging Data Structure
