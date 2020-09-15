@@ -39,4 +39,5 @@ ecosystem (in alphabetical order) since the latest release. If you contributed t
 your name is not listed in the [contributors appendix](https://github.com/bids-standard/bids-specification/blob/master/src/99-appendices/01-contributors.md), please add it.
 
 -   Max A. van den Boom 💻👀📖
--   Thomas E. Nichols 📖👀🚧 
+-   Thomas E. Nichols 📖👀🚧
+-   Stefan Appelhoff 🚧🔣
