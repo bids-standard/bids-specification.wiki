@@ -1,6 +1,6 @@
 This document conveys the process for submitting a BEP to BIDS.
 
-Starting place: This process assumes the BEP is ready to be opened as a pull request to the [`bids-specification` repository](https://github.com/bids-standard/bids-specification) under the [`bids-standard` organization](https://github.com/bids-standard).
+Starting place: This process assumes the BEP is ready to be opened as a pull request to the [`bids-specification` repository](https://github.com/bids-standard/bids-specification) under the [`bids-standard` organization](https://github.com/bids-standard). Please reach out to [the Maintainers](https://github.com/bids-standard/bids-specification/blob/master/DECISION-MAKING.md#maintainers-group) to let them know you are reaching this step in the process. They will assist the merging of the BEP into the Specification. 
 
 Submission deliverables:
 - Extension proposal
@@ -23,7 +23,7 @@ Please ensure there is a [BEP team](https://github.com/orgs/bids-standard/teams)
 3. Please label your PR’s with your bep tag. This will signal to the community which PR’s are for the specification or associated with a specific BEP
 4. When the branch is ready to be merged, please open a pull request against the `master` branch to signal the BEP is ready for final reviews. We ask your initial pull request to the `master` branch is clean of comments and has one commit - adding your extension to the specification. Please let our Maintainers know if you need assistance [squashing your commits](https://docs.github.com/en/github/collaborating-with-issues-and-pull-requests/about-pull-request-merges#squash-and-merge-your-pull-request-commits).
 
-The BEP lead will work with the Maintainers Group to coordinate the community review period.
+The BEP lead will work with the Maintainers Group to coordinate the community review period. The community review period is scheduled _after_ the pull request has been opened. 
 
 **Submitting the validator extension**
 
