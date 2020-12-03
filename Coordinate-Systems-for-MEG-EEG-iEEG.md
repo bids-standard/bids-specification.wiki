@@ -65,11 +65,13 @@ The BIDS validator checks the relevant coordinate system fields in the following
 
 ## Open questions
 
-- T1W and use of the `IntendedFor` field, see:
+- Should `T1w` be a valid value for `*CoordinateSystem`? If yes, should this always be in voxels? or mm, etc.? Relevant for the `IntendedFor` field. See also:
     - https://github.com/bids-standard/bids-specification/issues/661
     - https://github.com/bids-standard/bids-specification/pull/520#issuecomment-672757321
 - Should we allow all coordinate systems for all modalities, instead of supporting idiosyncrasies that are hard to argue for in some cases?
-- Given a MEG dataset with simultaneous EEG data collection ... would the MEG and EEG sensors be digitized in the same coordinate system? If yes, it is not meaningful to say that MEG modality has a set of restricted keywords for `*CoordinateSystem` which are not automatically valid for EEG
+- Given an MEG dataset with simultaneous EEG data collection ... would the MEG and EEG sensors be digitized in the same coordinate system? If yes, it is not meaningful to say that MEG modality has a set of restricted keywords for `*CoordinateSystem` which are not automatically valid for EEG
 - Should all supported `*CoordinateSystem` keywords be documented in the specification, or is "elsewhere" fine?
     - https://github.com/bids-standard/bids-specification/issues/658
 - in MRI, anatomical landmarks can be [specified with "voxels" as units](https://bids-specification.readthedocs.io/en/latest/04-modality-specific-files/01-magnetic-resonance-imaging-data.html#anatomical-landmarks) ... should we generally allow that (see also `IntendedFor` field and discussion), or should that be an MRI-only thing?
+- As mentioned above, the MEG `DigitizedHeadPoints` field points to a [`*_headshape.<ext>`](https://bids-specification.readthedocs.io/en/latest/04-modality-specific-files/02-magnetoencephalography.html#head-shape-and-electrode-description-_headshapeext) file, however these files are currently not very well specified in BIDS. How can we improve that state?
+    - https://github.com/bids-standard/bids-specification/issues/20
