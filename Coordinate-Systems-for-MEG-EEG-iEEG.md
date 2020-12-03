@@ -37,7 +37,7 @@ In `*Description`, data curators describe how Fiducials were placed (`FiducialsD
 
 In `*Coordinates`, data curators specify an object of arrays such as `{"name": [x_coord, y_coord, z_coord]}`, where `name` is the name of the electrode, fiducial, anatomical landmark, or similar, and the `*_coord` are the actual coordinates as numbers.
 
-## validation
+## Validation
 
 The BIDS validator checks the relevant coordinate system fields in the following three [JSON schema](https://json-schema.org/) files:
 
@@ -62,3 +62,14 @@ The BIDS validator checks the relevant coordinate system fields in the following
         - `HeadCoil*`
         - `DigitizedHeadPoints*`
             - here, a `DigitizedHeadPointsCoordinates` does not exist, but the field `DigitizedHeadPoints` provides a link to a file where the coordinates are saved, in manufacturer specific formats, as described in [the MEG section of the specification](https://bids-specification.readthedocs.io/en/latest/04-modality-specific-files/02-magnetoencephalography.html#head-shape-and-electrode-description-_headshapeext).
+
+## Open questions
+
+- T1W and use of the `IntendedFor` field, see:
+    - https://github.com/bids-standard/bids-specification/issues/661
+    - https://github.com/bids-standard/bids-specification/pull/520#issuecomment-672757321
+- Should we allow all coordinate systems for all modalities, instead of supporting idiosyncrasies that are hard to argue for in some cases?
+- Given a MEG dataset with simultaneous EEG data collection ... would the MEG and EEG sensors be digitized in the same coordinate system? If yes, it is not meaningful to say that MEG modality has a set of restricted keywords for `*CoordinateSystem` which are not automatically valid for EEG
+- Should all supported `*CoordinateSystem` keywords be documented in the specification, or is "elsewhere" fine?
+    - https://github.com/bids-standard/bids-specification/issues/658
+- in MRI, anatomical landmarks can be [specified with "voxels" as units](https://bids-specification.readthedocs.io/en/latest/04-modality-specific-files/01-magnetic-resonance-imaging-data.html#anatomical-landmarks) ... should we generally allow that (see also `IntendedFor` field and discussion), or should that be an MRI-only thing?
