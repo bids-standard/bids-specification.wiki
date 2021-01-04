@@ -40,3 +40,4 @@ your name is not listed in the [contributors appendix](https://github.com/bids-s
 
 - Peter Examplename 📹
 - Guiomar Niso 🤔 🎨 🔍 👀 📋 📝 🔧🐛 💻 🔣 ✅ 💬 
+- Agah Karakuzu 💬 📖 🔣 🤔
