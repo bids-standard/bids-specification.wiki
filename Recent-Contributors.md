@@ -36,7 +36,7 @@ Legend (source:
 
 The following individuals have contributed to the Brain Imaging Data Structure
 ecosystem (in alphabetical order) since the latest release. If you contributed to the BIDS ecosystem and
-your name is not listed in the [contributors appendix](https://github.com/bids-standard/bids-specification/blob/master/src/99-appendices/01-contributors.md), please add it.
+your name is not listed in the [contributors appendix](https://github.com/bids-standard/bids-specification/blob/master/src/99-appendices/01-contributors.md) or your contribution requires updating, please add it **here**. Before the next release of the BIDS specification, the contributors appendix will be updated accordingly.
 
 - Peter Examplename 📹
 - Guiomar Niso 🤔 🎨 🔍 👀 📋 📝 🔧🐛 💻 🔣 ✅ 💬 
