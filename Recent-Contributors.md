@@ -44,3 +44,4 @@ your name is not listed in the [contributors appendix](https://github.com/bids-s
 - Tibor Auer 💬 🐛 📖 🤔
 - Mathieu Boudreau 💬 🤔 📢
 - Christopher J. Markiewicz 💬🐛💻📖🔣🎨💡📋🤔🚧🔌👀🔧📢
+- Ashley G. Gillman 📖
