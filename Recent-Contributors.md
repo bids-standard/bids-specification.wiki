@@ -45,3 +45,4 @@ your name is not listed in the [contributors appendix](https://github.com/bids-s
 - Mathieu Boudreau 💬 🤔 📢
 - Christopher J. Markiewicz 💬🐛💻📖🔣🎨💡📋🤔🚧🔌👀🔧📢
 - Ashley G. Gillman 📖
+- Wietske van der Zwaag 🔣 💬
