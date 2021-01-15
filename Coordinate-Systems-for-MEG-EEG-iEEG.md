@@ -56,7 +56,7 @@ The BIDS validator checks the relevant coordinate system fields in the following
         - `Fiducials*`
         - `AnatomicalLandmarks*`
     - MEG
-        - `EEG*`
+        - `EEG*` only in case EEG is recorded along with the MEG system, not with a separate EEG system  
         - `Fiducials*` ... but only `FiducialsDescription`, not the other fields
         - `AnatomicalLandmarks*`
         - `HeadCoil*`
