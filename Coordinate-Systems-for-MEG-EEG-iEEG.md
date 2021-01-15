@@ -33,7 +33,7 @@ If the `*CoordinateSystem` is not part of BIDS, the value `Other` can be used, i
 
 `*CoordinateUnits` usually have to be in mm, cm, or m.
 
-In `*Description`, data curators describe how Fiducials were placed (`FiducialsDescription` is the only field with `*Description`)
+In `FiducialsDescription`, data curators describe how Fiducials were placed.
 
 In `*Coordinates`, data curators specify an object of arrays such as `{"name": [x_coord, y_coord, z_coord]}`, where `name` is the name of the electrode, fiducial, anatomical landmark, or similar, and the `*_coord` are the actual coordinates as numbers.
 
