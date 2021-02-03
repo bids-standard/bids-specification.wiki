@@ -46,3 +46,4 @@ your name is not listed in the [contributors appendix](https://github.com/bids-s
 - Ashley G. Gillman 📖
 - Wietske van der Zwaag 🔣 💬
 - Robert Oostenveld 💬🐛📝💻🖋📖🔣🎨💡📋🤔🚇👀🔧📢📓📹
+- Dan Levitas 📖
