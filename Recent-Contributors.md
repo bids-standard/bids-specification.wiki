@@ -47,3 +47,4 @@ your name is not listed in the [contributors appendix](https://github.com/bids-s
 - Wietske van der Zwaag 🔣 💬
 - Robert Oostenveld 💬🐛📝💻🖋📖🔣🎨💡📋🤔🚇👀🔧📢📓📹
 - Dan Levitas 📖
+- Eduard Ort 📖
