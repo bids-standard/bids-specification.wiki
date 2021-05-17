@@ -9,7 +9,7 @@ Submission deliverables:
   - These examples will be used to test the validator is working properly
 
 Suggested deliverables:
-- Preprint of the new extension (if applicable)
+- Preprint of the new extension (if applicable - please refer to the BEP paper writing suggestion below)
 - Press release for the [`bids-website`](https://github.com/bids-standard/bids-website) [news section](https://github.com/bids-standard/bids-website/tree/gh-pages/_posts)
 
 **Giving collaborators additional permissions within our `bids-standard` organization**
@@ -38,3 +38,11 @@ The BEP lead will work with the Maintainers Group to coordinate the community re
 2) Please name the branch following the convention: bepxxx (e.g. bep003)
 3) Please label your PR’s with your bep tag. This will clearly differentiate your work from those of the master branch
 4) When the examples are ready to be merged, please open a pull request against the master branch and tag Ross Blair (@rwblair)
+
+**BEP paper writing suggestion**
+
+This suggestion is intended to help BEP leads work more transparently while undergoing the BEP paper writing process. These suggestions are not required for submitting the BEP for incorporation into the BIDS-specification. 
+
+- As the BEP paper is being put together, it may be valuable to share drafts with the BIDS community via the [bids-discussion google group](https://groups.google.com/g/bids-discussion). This will help you gather the most feedback from the BIDS community and strengthen the paper.
+- The BEP paper draft can be shared directly on the BEP submission pull request. As the pull request is further looked over by the community, the paper can be enhanced during the review period. 
+
