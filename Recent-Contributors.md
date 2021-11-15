@@ -70,3 +70,47 @@ your name is not listed in the [contributors appendix](https://github.com/bids-s
 - Nicholas Traut 📖🔧💻
 - Joke Durnez 📖🔧💻
 - Jakub Kaczmarzyk 📖🔧🚇
+- Graham Searle 📖
+- Shashank Bansal  📖
+- Andrew Hoopes 📖
+- Martin Szinte 📖
+- Dejan Draschkow 📖
+- Bertrand Thirion  📖
+- Manjari Narayan 📖
+- Jeanette Mumford  📖
+- Gang Chen  📖
+- Hernando Ombao  📖
+- Rémi Adon 📖
+- Felipe Orihuela-Espina 📖
+- Luca Pollonini 📖
+- Helena Cockx 📖
+- Ethan Blackwood 👀📖
+- Samuel Garcia 🤔👀📖
+- Jose Manuel Saborit  📖
+- Maria de la Iglesia 📖
+- Sein Jeung 📖
+- Julius Welzel 📖
+- Timo Berg 📖
+- Sören Grothkopp 📖
+- James Gholam  📖
+- Leandro Beltrachini 📖
+- Filip Szczepankiewicz 📖
+- Michael Schirner 📖
+- Petra Ritter 📖
+- Giuseppe Gallitto  📖
+- Balint Kincses 📖
+- Christian Büchel 📖
+- Ulrike Bingel  📖
+- Tor Wager  📖
+- Tamas Spisak 📖
+- Maureen J Shader 📖
+- David Boas 📖
+- David McAlpine 📖
+- Hamish Innes-Brown 📖
+- Klara Gregorova 📖
+- Benjamin Gagl 📖
+- Chloé Pasturel 📖
+- Kangjoo Lee 📖
+- Mark Mikkelsen 📖
+- William Clarke 📖
+- Martin Wilson 📖
