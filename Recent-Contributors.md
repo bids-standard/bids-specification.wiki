@@ -114,3 +114,13 @@ your name is not listed in the [contributors appendix](https://github.com/bids-s
 - Mark Mikkelsen 📖
 - William Clarke 📖
 - Martin Wilson 📖
+- Robert Luke  📖
+- alberto lazari 📖
+- Pieter Vandemaele 📖
+- Sara Elgayar 📖
+- Joseph Woods 📖
+- Joost Kuijer 📖
+- John Detre 📖
+- Hanzhang Lu 📖
+- David Alsop 📖
+- Sjoerd Vos 📖
