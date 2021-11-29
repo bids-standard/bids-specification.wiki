@@ -13,9 +13,9 @@ If you want to join the biweekly meetings, please get in touch with Franklin Fei
 
 ## BIDS Maintainers Reports
 
-The monthly reports that the BIDS maintainers submit to the BIDS steering group as per our governance (see: https://bids.neuroimaging.io/governance.html#bids-maintainers-group)
+The monthly reports that the BIDS maintainers submit to the BIDS steering group as per the [BIDS Governance Document](https://bids.neuroimaging.io/governance.html#bids-maintainers-group).
 
-https://drive.google.com/drive/folders/1UQOWNE6jWr4D3C2j-aA6hbFk2Op7c2LM?usp=sharing
+[(Link to Google Drive containing all reports)](https://drive.google.com/drive/folders/1UQOWNE6jWr4D3C2j-aA6hbFk2Op7c2LM?usp=sharing)
 
 If you have ideas on how to improve these reports or make them more usable to a wider audience,
 please suggest changes in the respective Google Docs.
