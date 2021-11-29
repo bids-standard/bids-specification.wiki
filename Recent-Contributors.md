@@ -124,3 +124,18 @@ your name is not listed in the [contributors appendix](https://github.com/bids-s
 - Hanzhang Lu 📖
 - David Alsop 📖
 - Sjoerd Vos 📖
+- Marie-Hélène Bourget 📖
+- Julien Cohen-Adad 📖
+- Ilona Lipp 📖
+- Ali Khan 📖
+- Gustav Nilsonne 📖
+- Giacomo Mazzamuto 📖
+- Lee Kamentsky 📖
+- Timo Dickscheid 📖
+- Markus Morawski 📖
+- Filippo Maria Castelli 📖
+- Paule-Joanne Toussaint 📖
+- Sylvain Takerkart 📖
+- Julia Sprenger 📖
+- Étienne Bergeron 📖
+- Alexandru Foias 📖
