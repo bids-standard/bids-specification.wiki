@@ -137,5 +137,6 @@ your name is not listed in the [contributors appendix](https://github.com/bids-s
 - Paule-Joanne Toussaint 📖
 - Sylvain Takerkart 📖
 - Julia Sprenger 📖
-- Étienne Bergeron 📖
+- Étienne Bergeron 💻
 - Alexandru Foias 📖
+- Yuan Wang 💻
