@@ -115,7 +115,7 @@ your name is not listed in the [contributors appendix](https://github.com/bids-s
 - William Clarke 📖
 - Martin Wilson 📖
 - Robert Luke  📖
-- alberto lazari 📖
+- Alberto lazari 📖
 - Pieter Vandemaele 📖
 - Sara Elgayar 📖
 - Joseph Woods 📖
@@ -124,19 +124,19 @@ your name is not listed in the [contributors appendix](https://github.com/bids-s
 - Hanzhang Lu 📖
 - David Alsop 📖
 - Sjoerd Vos 📖
-- Marie-Hélène Bourget 📖
-- Julien Cohen-Adad 📖
+- Marie-Hélène Bourget 📖🔣💻🤔
+- Julien Cohen-Adad 📖🔣🤔
 - Ilona Lipp 📖
 - Ali Khan 📖
 - Gustav Nilsonne 📖
-- Giacomo Mazzamuto 📖
+- Giacomo Mazzamuto 📖🔣
 - Lee Kamentsky 📖
 - Timo Dickscheid 📖
 - Markus Morawski 📖
-- Filippo Maria Castelli 📖
+- Filippo Maria Castelli 📖🔣
 - Paule-Joanne Toussaint 📖
 - Sylvain Takerkart 📖
 - Julia Sprenger 📖
-- Étienne Bergeron 💻
-- Alexandru Foias 📖
+- Étienne Bergeron 🔣💻
+- Alexandru Foias 📖🔣
 - Yuan Wang 💻
