@@ -39,3 +39,4 @@ ecosystem (in alphabetical order) since the latest release. If you contributed t
 your name is not listed in the [contributors appendix](https://github.com/bids-standard/bids-specification/blob/master/src/99-appendices/01-contributors.md) or your contribution requires updating, please add it **here**. Before the next release of the BIDS specification, the contributors appendix will be updated accordingly.
 
 - Mateusz Pawlik 🤔 📖 🚧 👀 🐛
+- Anibal Sólon 🐛
