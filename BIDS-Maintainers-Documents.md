@@ -9,7 +9,7 @@ If you want to contribute, please leave your comments in the Google Doc.
 
 Notes from the BIDS maintainers group's biweekly meetings are available in this [Google Doc](https://docs.google.com/document/d/1MuwZt6ToZmsPgH6naFVlPDFtNUz61DzlaZmdNHIAotg/edit?usp=sharing).
 
-If you want to join the biweekly meetings, please get in touch with Franklin Feingold.
+If you want to join the biweekly meetings, please get in touch with Stefan Appelhoff.
 
 ## BIDS Maintainers Reports
 
