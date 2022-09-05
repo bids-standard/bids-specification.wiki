@@ -40,3 +40,10 @@ your name is not listed in the [contributors appendix](https://github.com/bids-s
 
 - Mateusz Pawlik 🤔 📖 🚧 👀 🐛
 - Anibal Sólon 🐛
+- Duncan Macleod 🚇
+- Ben Beasley 💻
+- Gregory Noack 💻 ⚠️
+- Max van den Boom 💻 🐛
+- Nell Hardcastle 💻 🤔 🚇 💬 👀
+- Rohan Goyal 💻
+
