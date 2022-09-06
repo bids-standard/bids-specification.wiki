@@ -7,7 +7,7 @@ If you want to contribute, please leave your comments in the Google Doc.
 
 ## BIDS Maintainers Meeting Notes
 
-Notes from the BIDS maintainers group's biweekly meetings are available in this [Google Doc](https://docs.google.com/document/d/1MuwZt6ToZmsPgH6naFVlPDFtNUz61DzlaZmdNHIAotg/edit?usp=sharing).
+Notes from the BIDS maintainers group's biweekly meetings are available in this [Google Doc](https://docs.google.com/document/d/1wF6nVu8Z7S_aCd6cGoV0My7TS3JANKzzSEAFTW4gQ8w/edit?usp=sharing).
 
 If you want to join the biweekly meetings, please get in touch with Stefan Appelhoff.
 
