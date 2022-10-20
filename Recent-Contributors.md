@@ -46,4 +46,15 @@ your name is not listed in the [contributors appendix](https://github.com/bids-s
 - Max van den Boom 💻 🐛
 - Nell Hardcastle 💻 🤔 🚇 💬 👀
 - Rohan Goyal 💻
+* Giacomo Bertazzoli 📖
+* Vittorio Iacovella 📖
+* Carlo Miniussi 📖
+* Marta Bortoletto 📖
+* Martina Bulgari 📖
+* Eleonora Marcantoni 📖
+* Giacomo Guidali 📖
+- Cyrus Eierud 💻
+
+
+
 
