@@ -38,22 +38,8 @@ The following individuals have contributed to the Brain Imaging Data Structure
 ecosystem (in alphabetical order) since the latest release. If you contributed to the BIDS ecosystem and
 your name is not listed in the [contributors appendix](https://github.com/bids-standard/bids-specification/blob/master/src/99-appendices/01-contributors.md) or your contribution requires updating, please add it **here**. Before the next release of the BIDS specification, the contributors appendix will be updated accordingly.
 
-- Mateusz Pawlik 🤔 📖 🚧 👀 🐛
-- Anibal Sólon 🐛
-- Duncan Macleod 🚇
-- Ben Beasley 💻
-- Gregory Noack 💻 ⚠️
-- Max van den Boom 💻 🐛
-- Nell Hardcastle 💻 🤔 🚇 💬 👀
-- Rohan Goyal 💻
-* Giacomo Bertazzoli 📖
-* Vittorio Iacovella 📖
-* Carlo Miniussi 📖
-* Marta Bortoletto 📖
-* Martina Bulgari 📖
-* Eleonora Marcantoni 📖
-* Giacomo Guidali 📖
-- Cyrus Eierud 💻
+- Example Person 🤔 📖 🚧 👀 🐛
+
 
 
 
