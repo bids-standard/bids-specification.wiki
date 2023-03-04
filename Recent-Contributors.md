@@ -34,12 +34,60 @@ Legend (source:
 | 📓    | User testing (of new features, tools, etc.)                                       |
 | 📹    | Videos                                                                      |
 
-The following individuals have contributed to the Brain Imaging Data Structure
-ecosystem (in alphabetical order) since the latest release. If you contributed to the BIDS ecosystem and
-your name is not listed in the [contributors appendix](https://github.com/bids-standard/bids-specification/blob/master/src/appendices/contributors.md) or your contribution requires updating, please add it **here**. Before the next release of the BIDS specification, the contributors appendix will be updated accordingly.
+If you contributed to the BIDS ecosystem and
+your name is not listed in the [contributors appendix](https://github.com/bids-standard/bids-specification/blob/master/src/appendices/contributors.md) or your contribution requires updating,
+please add it **here** by using the template below.
 
-- Example Person 🤔 📖 🚧 👀 🐛
-- Luke J. Edwards 📖
+Before the next release of the BIDS specification,
+the contributors appendix will be updated accordingly.
+
+As a BIDS contributor you can get to vote during BIDS steering group elections,
+but the maintainers will need some contact information to reach you.
+
+If you add your email below,
+it will then appear on the repository (in our .tributors and CITATION.CFF file). 
+If you do not want your email to be made public, 
+then you should communicate your email to the maintainers privately so they can contact you.
+
+## Template
+
+```markdown
+- name:
+- contributions: 
+- email (optional): 
+- github (optional): 
+- affiliation (optional): 
+- orcid (optional): 
+- bio (optional): 
+- website (optional): 
+```
+
+## Examples
+
+### 1
+
+- name: Maria Salomea Skłodowska
+- email: marie-curie@openscience.com
+- github: MarieCurie
+- affiliation: Open-Science University, Earth
+- orcid: 0320-4024-4203-5343
+- contributions: doc, ideas, bug, review
+
+### 2
+
+- name: Margaret Elaine Heafield
+- email: margaret-heafield@apollo.com
+- github: Margaret-Heafield
+- affiliation: apollo space program, Earth
+- orcid: 0320-4024-4203-5343
+- contributions: 🤔 📖 🚧 👀 🐛
+
+## New contributors
+
+### 1
+
+- name: Luke J. Edwards
+- contributions: 📖
 
 
 
