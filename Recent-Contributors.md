@@ -87,6 +87,7 @@ then you should communicate your email to the maintainers privately so they can 
 ### 1
 
 - name: Luke J. Edwards
+- github: lukeje
 - contributions: 📖
 
 
