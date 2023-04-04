@@ -90,7 +90,52 @@ then you should communicate your email to the maintainers privately so they can 
 - github: lukeje
 - contributions: 📖
 
+### 2
 
+- name: Sein Jeung
+- contributions: 💬🐛💻📖🔣🤔🔧📓 
+- email : seinjeung@gmail.com 
+- github : sjeung 
+- affiliation : Technical University Berlin
+- orcid : 0000-0002-0247-087X
 
+### 3
+
+- name: Julius Welzel
+- contributions: 💬🐛💻📖🔣🤔📓 
+- email : 
+- github : JuliusWelzel
+- affiliation : Kiel University
+
+### 4
+
+- name: Helena Cockx
+- contributions: 💬📖🤔 
+- email : helena.cockx@donders.ru.nl
+- github : helenacockx
+- affiliation : Radboud University
+
+### 5
+
+- name: Timo Berg
+- contributions: 📖🤔📓 
+- email : timo.berg@campus.tu-berlin.de
+- github : timo-berg
+- affiliation : Technical University Berlin
+
+### 6
+
+- name: Sören Grothkopp
+- contributions: 🔣📓
+- email : s.grothkopp@secure.mailbox.org
+- github : sgrothk
+- affiliation : Technical University Berlin
+
+### 7
+
+- name: Klaus Gramann
+- contributions: 📖🤔 
+- email : klaus.gramann@tu-berlin.de
+- affiliation : Technical University Berlin
 
 
