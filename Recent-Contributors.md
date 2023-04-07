@@ -103,7 +103,7 @@ then you should communicate your email to the maintainers privately so they can 
 
 - name: Julius Welzel
 - contributions: 💬🐛💻📖🔣🤔📓 
-- email : 
+- email : julius.welzel@gmail.com
 - github : JuliusWelzel
 - affiliation : Kiel University
 
@@ -138,4 +138,17 @@ then you should communicate your email to the maintainers privately so they can 
 - email : klaus.gramann@tu-berlin.de
 - affiliation : Technical University Berlin
 
+### 8
+
+- name: Clint Hansen
+- contributions: 📖🤔 
+- email : c.hansen@neurologie.uni-kiel.de
+- affiliation : Kiel University
+
+### 9
+
+- name: Elke Warmerdam
+- contributions: 📖🔣🤔
+- email : elke.warmerdam@uni-saarland.de
+- affiliation : Saarland University
 
