@@ -152,14 +152,14 @@ then you should communicate your email to the maintainers privately so they can 
 - email : elke.warmerdam@uni-saarland.de
 - affiliation : Saarland University
 
-### 9
+### 10
 
 - name : Arnaud Delorme 
 - contributions: 📖💡🤔
 - github : @arnodelorme
 - affiliation : Swartz Center for Computational Neuroscience
 
-### 10
+### 11
 
 - name: Dung Truong
 - contributions: 🤔
