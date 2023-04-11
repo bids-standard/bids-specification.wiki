@@ -152,3 +152,17 @@ then you should communicate your email to the maintainers privately so they can 
 - email : elke.warmerdam@uni-saarland.de
 - affiliation : Saarland University
 
+### 9
+
+- name : Arnaud Delorme 
+- contributions: 📖💡🤔
+- github : @arnodelorme
+- affiliation : Swartz Center for Computational Neuroscience
+
+### 10
+
+- name: Dung Truong
+- contributions: 🤔
+- github : @dungscout96
+- affiliation : Swartz Center for Computational Neuroscience
+
