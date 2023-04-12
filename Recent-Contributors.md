@@ -163,6 +163,7 @@ then you should communicate your email to the maintainers privately so they can 
 
 - name: Dung Truong
 - contributions: 🤔
+- email : dutruong@ucsd.edu
 - github : @dungscout96
 - affiliation : Swartz Center for Computational Neuroscience
 
