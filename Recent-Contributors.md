@@ -167,3 +167,11 @@ then you should communicate your email to the maintainers privately so they can 
 - github : @dungscout96
 - affiliation : Swartz Center for Computational Neuroscience
 
+### 12
+
+- name: Christine Rogers
+- contributions: 🤔🚇📖🔣🔧
+- email: christine.rogers@mcgill.ca
+- github: @christinerogers
+- affiliation: McGill Centre for Integrative Neuroscience, Montreal Neurological Institute
+
