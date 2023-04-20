@@ -174,4 +174,5 @@ then you should communicate your email to the maintainers privately so they can 
 - email: christine.rogers@mcgill.ca
 - github: @christinerogers
 - affiliation: McGill Centre for Integrative Neuroscience, Montreal Neurological Institute
+- orcid: 0000-0002-9893-8448
 
