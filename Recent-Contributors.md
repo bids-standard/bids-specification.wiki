@@ -1,4 +1,4 @@
-This wiki is used for capturing contributors since the latest release. This list will be added to the [Contributors appendix](https://github.com/bids-standard/bids-specification/blob/master/src/99-appendices/01-contributors.md) upon a release.
+This wiki is used for capturing contributors since the latest release. This list will be added to the [Contributors appendix](https://github.com/bids-standard/bids-specification/blob/master/src/appendices/contributors.md) upon a release.
 
 # Appendix I: Contributors
 
