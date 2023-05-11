@@ -88,7 +88,9 @@ then you should communicate your email to the maintainers privately so they can 
 
 - name: Luke J. Edwards
 - github: lukeje
-- contributions: 📖
+- affiliation: Max Planck Institute for Human Cognitive and Brain Sciences
+- orcid: 0000-0002-8320-7298
+- contributions: 📖💬
 
 ### 2
 
