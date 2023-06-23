@@ -34,7 +34,7 @@ Legend (source:
 | 📓    | User testing (of new features, tools, etc.)                                       |
 | 📹    | Videos                                                                      |
 
-## Adding yourself as a contibutor
+## Adding yourself as a contributor
 
 If you contributed to the BIDS ecosystem and
 your name is not listed in the [contributors appendix](https://github.com/bids-standard/bids-specification/blob/master/src/appendices/contributors.md) or your contribution requires updating,
