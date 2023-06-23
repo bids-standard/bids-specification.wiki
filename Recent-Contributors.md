@@ -1,6 +1,6 @@
 This wiki is used for capturing contributors since the latest release. This list will be added to the [Contributors appendix](https://github.com/bids-standard/bids-specification/blob/master/src/appendices/contributors.md) upon a release.
 
-# Appendix I: Contributors
+# Contributors
 
 Legend (source:
 [allcontributors.org/docs/en/emoji-key](allcontributors.org/docs/en/emoji-key))
@@ -33,6 +33,8 @@ Legend (source:
 | 📢    | Talks                                                                       |
 | 📓    | User testing (of new features, tools, etc.)                                       |
 | 📹    | Videos                                                                      |
+
+## Adding yourself as a contibutor
 
 If you contributed to the BIDS ecosystem and
 your name is not listed in the [contributors appendix](https://github.com/bids-standard/bids-specification/blob/master/src/appendices/contributors.md) or your contribution requires updating,
