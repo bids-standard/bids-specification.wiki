@@ -37,19 +37,22 @@ Legend (source:
 ## Adding yourself as a contributor
 
 If you contributed to the BIDS ecosystem and
-your name is not listed in the [contributors appendix](https://github.com/bids-standard/bids-specification/blob/master/src/appendices/contributors.md) or your contribution requires updating,
-please add it **here** by using the template below.
+your name is not listed in the [Contributors appendix](https://github.com/bids-standard/bids-specification/blob/master/src/appendices/contributors.md) or your contribution requires updating,
+please add it [**here**](#new-contributors) by using the template below.
 
 Before the next release of the BIDS specification,
-the contributors appendix will be updated accordingly.
+the Contributors appendix will be updated accordingly.
 
 As a BIDS contributor you can get to vote during BIDS steering group elections,
 but the maintainers will need some contact information to reach you.
 
 If you add your email below,
-it will then appear on the repository (in our .tributors and CITATION.CFF file). 
+it will then appear on the repository (in our `.tributors` and `CITATION.cff` file). 
 If you do not want your email to be made public, 
-then you should communicate your email to the maintainers privately so they can contact you.
+then you **should** communicate your email to the maintainers privately
+([bids.maintenance+question@gmail.com](mailto:bids.maintenance+question@gmail.com)), so they can contact you.
+
+
 
 ## Template
 
