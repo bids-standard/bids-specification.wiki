@@ -117,4 +117,14 @@ then you **should** communicate your email to the maintainers privately
 - affiliation (optional): LORIS, MCIN, Montreal Neurological Institute, McGill University
 - orcid (optional): 
 - bio (optional): 
-- website (optional): 
+- website (optional):
+
+###
+- name: Tyler Collins
+- contributions: 🔧🔢  
+- email (optional): tyler.collins@mcin.ca
+- github (optional): 
+- affiliation (optional): BrockU, LORIS, MCIN, Montreal Neurological Institute, McGill University
+- orcid (optional): 
+- bio (optional): 
+- website (optional):  
