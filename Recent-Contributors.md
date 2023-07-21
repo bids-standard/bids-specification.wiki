@@ -88,3 +88,33 @@ then you **should** communicate your email to the maintainers privately
 - contributions: 🤔 📖 🚧 👀 🐛
 
 ## New contributors
+
+###
+- name: Jefferson Casimir
+- contributions: 🔧 
+- email (optional): jefferson.casimir@mcin.ca
+- github (optional): 
+- affiliation (optional): LORIS, MCIN, Montreal Neurological Institute, McGill University
+- orcid (optional): 
+- bio (optional): 
+- website (optional): 
+
+###
+- name: Laetitia Fesselier
+- contributions: 🔧 
+- email (optional): laetitia.fesselier@mcin.ca
+- github (optional): 
+- affiliation (optional): LORIS, MCIN, Montreal Neurological Institute, McGill University
+- orcid (optional): 
+- bio (optional): 
+- website (optional): 
+
+###
+- name: Alizee Wickenheiser
+- contributions: 🔧 
+- email (optional): alizee.wickenheiser@mcin.ca
+- github (optional): 
+- affiliation (optional): LORIS, MCIN, Montreal Neurological Institute, McGill University
+- orcid (optional): 
+- bio (optional): 
+- website (optional): 
