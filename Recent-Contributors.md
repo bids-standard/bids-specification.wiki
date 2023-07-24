@@ -2,8 +2,7 @@ This wiki is used for capturing contributors since the latest release. This list
 
 # Contributors
 
-Legend (source:
-[[allcontributors.org/docs/en/emoji-key](https://allcontributors.org/docs/en/emoji-key)](https://allcontributors.org/docs/en/emoji-key))
+Legend (source: [https://allcontributors.org/docs/en/emoji-key](https://allcontributors.org/docs/en/emoji-key))
 
 | Emoji | Represents                                                                        |
 |:------|:----------------------------------------------------------------------------------|
