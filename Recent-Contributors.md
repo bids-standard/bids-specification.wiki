@@ -132,7 +132,7 @@ then you **should** communicate your email to the maintainers privately
 ###
 - name: Steven Meisler
 - contributions: 💬🐛💻 
-- email (optional): smeisler13@gmail.com
+- email (optional): smeisler@g.harvard.edu
 - github (optional): smeisler
 - affiliation (optional): Program in Speech and Hearing Bioscience and Technology, Harvard University
 - orcid (optional): 0000-0002-8888-1572
