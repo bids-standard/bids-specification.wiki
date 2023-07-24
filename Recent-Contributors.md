@@ -138,3 +138,8 @@ then you **should** communicate your email to the maintainers privately
 - orcid (optional): 0000-0002-8888-1572
 - bio (optional): 
 - website (optional): https://www.StevenMeisler.com
+
+###
+- name: Franco Pestilli
+- contributions: 📢
+- email (optional): 
