@@ -128,3 +128,13 @@ then you **should** communicate your email to the maintainers privately
 - orcid (optional): 
 - bio (optional): 
 - website (optional):  
+
+###
+- name: Steven Meisler
+- contributions: 💬🐛💻 
+- email (optional): smeisler13@gmail.com
+- github (optional): smeisler
+- affiliation (optional): Program in Speech and Hearing Bioscience and Technology, Harvard University
+- orcid (optional): 0000-0002-8888-1572
+- bio (optional): 
+- website (optional): https://www.StevenMeisler.com
