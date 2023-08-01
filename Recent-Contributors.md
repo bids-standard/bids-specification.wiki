@@ -130,7 +130,7 @@ then you **should** communicate your email to the maintainers privately
 
 ###
 - name: Steven Meisler
-- contributions: 💬🐛💻 
+- contributions: 💬🐛💻🔧📓 
 - email (optional): smeisler@g.harvard.edu
 - github (optional): smeisler
 - affiliation (optional): Program in Speech and Hearing Bioscience and Technology, Harvard University
