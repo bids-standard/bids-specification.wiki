@@ -89,6 +89,16 @@ then you **should** communicate your email to the maintainers privately
 ## New contributors
 
 ###
+- name: Cecile Madjar
+- contributions: 🔧🔢 
+- email (optional): cecile.madjar@mcin.ca
+- github (optional): 
+- affiliation (optional): LORIS, MCIN, Montreal Neurological Institute, McGill University
+- orcid (optional): 
+- bio (optional): 
+- website (optional): 
+
+###
 - name: Jefferson Casimir
 - contributions: 🔧 
 - email (optional): jefferson.casimir@mcin.ca
