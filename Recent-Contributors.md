@@ -51,7 +51,11 @@ If you do not want your email to be made public,
 then you **should** communicate your email to the maintainers privately
 ([bids.maintenance+question@gmail.com](mailto:bids.maintenance+question@gmail.com)), so they can contact you.
 
+## Updating your info
 
+You can also use the wiki to update your details as a contributor.
+
+If you want to add new contributions, you do not need to readd all your previous contributions. Just add the new ones.
 
 ## Template
 
@@ -89,66 +93,12 @@ then you **should** communicate your email to the maintainers privately
 ## New contributors
 
 ###
-- name: Cecile Madjar
-- contributions: 🔧🔢 
-- email (optional): cecile.madjar@mcin.ca
-- github (optional): 
-- affiliation (optional): LORIS, MCIN, Montreal Neurological Institute, McGill University
-- orcid (optional): 
-- bio (optional): 
-- website (optional): 
-
-###
-- name: Jefferson Casimir
-- contributions: 🔧 
-- email (optional): jefferson.casimir@mcin.ca
-- github (optional): 
-- affiliation (optional): LORIS, MCIN, Montreal Neurological Institute, McGill University
-- orcid (optional): 
-- bio (optional): 
-- website (optional): 
-
-###
-- name: Laetitia Fesselier
-- contributions: 🔧 
-- email (optional): laetitia.fesselier@mcin.ca
-- github (optional): 
-- affiliation (optional): LORIS, MCIN, Montreal Neurological Institute, McGill University
-- orcid (optional): 
-- bio (optional): 
-- website (optional): 
-
-###
-- name: Alizee Wickenheiser
-- contributions: 🔧 
-- email (optional): alizee.wickenheiser@mcin.ca
-- github (optional): 
-- affiliation (optional): LORIS, MCIN, Montreal Neurological Institute, McGill University
-- orcid (optional): 
-- bio (optional): 
-- website (optional):
-
-###
-- name: Tyler Collins
-- contributions: 🔧🔢  
-- email (optional): tyler.collins@mcin.ca
-- github (optional): 
-- affiliation (optional): BrockU, LORIS, MCIN, Montreal Neurological Institute, McGill University
-- orcid (optional): 
-- bio (optional): 
-- website (optional):  
-
-###
-- name: Steven Meisler
-- contributions: 💬🐛💻🔧📓 
-- email (optional): smeisler@g.harvard.edu
-- github (optional): smeisler
-- affiliation (optional): Program in Speech and Hearing Bioscience and Technology, Harvard University
-- orcid (optional): 0000-0002-8888-1572
-- bio (optional): 
-- website (optional): https://www.StevenMeisler.com
-
-###
-- name: Franco Pestilli
-- contributions: 📢
+- name: 
+- contributions: 
 - email (optional): 
+- github (optional): 
+- affiliation (optional):
+- orcid (optional): 
+- bio (optional): 
+- website (optional): 
+
