@@ -55,7 +55,9 @@ then you **should** communicate your email to the maintainers privately
 
 You can also use the wiki to update your details as a contributor.
 
-If you want to add new contributions, you do not need to readd all your previous contributions. Just add the new ones.
+Any new value will replace the old one. If left empty, it won't be changed. Get in touch with us if you want to remove some information.
+
+If you want to add new contributions, you do not need to re-add all your previous contributions. Just add the new ones.
 
 ## Template
 
