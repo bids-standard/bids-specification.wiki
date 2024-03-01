@@ -95,8 +95,8 @@ If you want to add new contributions, you do not need to re-add all your previou
 ## New contributors
 
 ###
-- name: 
-- contributions: 
+- name: Mark Mikkelsen
+- contributions: 📖💻
 - email (optional): 
 - github (optional): 
 - affiliation (optional):
