@@ -104,3 +104,13 @@ If you want to add new contributions, you do not need to re-add all your previou
 - bio (optional): 
 - website (optional): 
 
+###
+- name: Nikita Beliy
+- contributions: 📖
+- email (optional): nikita.beliy@uliege.be
+- github (optional): nbeliy
+- affiliation (optional): University of Liege (Liege, Belgium)
+- orcid (optional): [0009-0002-0830-3279](https://orcid.org/0009-0002-0830-3279)
+- bio (optional): 
+- website (optional): 
+
