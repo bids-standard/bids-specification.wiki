@@ -96,13 +96,13 @@ If you want to add new contributions, you do not need to re-add all your previou
 
 ###
 - name: Mark Mikkelsen
-- contributions: 📖💻
-- email (optional): 
-- github (optional): 
-- affiliation (optional):
-- orcid (optional): 
+- contributions: 📖💻🔣👀
+- email (optional): mam4041@med.cornell.edu
+- github (optional): [markmikkelsen](https://github.com/markmikkelsen)
+- affiliation (optional): Weill Cornell Medicine
+- orcid (optional): [0000-0002-0349-3782](https://orcid.org/0000-0002-0349-3782)
 - bio (optional): 
-- website (optional): 
+- website (optional): https://mikkelsenlab.weill.cornell.edu/
 
 ###
 - name: Nikita Beliy
