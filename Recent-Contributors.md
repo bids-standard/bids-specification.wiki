@@ -122,4 +122,4 @@ If you want to add new contributions, you do not need to re-add all your previou
 - affiliation (optional): CatalystNeuro
 - orcid (optional): [0000-0001-5725-6910](https://orcid.org/0000-0001-5725-6910)
 - bio (optional): 
-- website (optional): bendichter.com
+- website (optional): https://bendichter.com/
