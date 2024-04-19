@@ -112,5 +112,14 @@ If you want to add new contributions, you do not need to re-add all your previou
 - affiliation (optional): University of Liege (Liege, Belgium)
 - orcid (optional): [0009-0002-0830-3279](https://orcid.org/0009-0002-0830-3279)
 - bio (optional): 
-- website (optional): 
+- website (optional):
 
+###
+- name: Benjamin Dichter 
+- contributions: 💻⚠️
+- email (optional): ben.dichter@catalystneuro.com
+- github (optional): bendichter
+- affiliation (optional): CatalystNeuro
+- orcid (optional): [0000-0001-5725-6910](https://orcid.org/0000-0001-5725-6910)
+- bio (optional): 
+- website (optional): bendichter.com
