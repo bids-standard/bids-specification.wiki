@@ -1,11 +1,10 @@
 ## BIDS Maintainers Group Guide
 
-The BIDS Maintainers Group guide can be found in this [Google Doc](https://docs.google.com/document/d/11U43QmYVZUVdCxpJeezmYpkHf4sbzWjjN2EIjbk4Pfo/).
+The BIDS Maintainers Group guide can be found in the ´bids-specification´ GitHub repository:
 
 The guide is not fixed and is continuously improved and changed.
-If you want to contribute, please leave your comments in the Google Doc.
-
-Note that this guide will in the future be moved from Google Docs to GitHub, see: https://github.com/bids-standard/bids-specification/pull/1770
+If you want to contribute, please open an issue on the `bids-specification` GitHub repository,
+or provide a Pull Request with your suggested changes.
 
 ## BIDS Maintainers Group Meeting Notes
 
