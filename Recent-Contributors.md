@@ -110,7 +110,7 @@ If you want to add new contributions, you do not need to re-add all your previou
 - email (optional): nikita.beliy@uliege.be
 - github (optional): nbeliy
 - affiliation (optional): University of Liege (Liege, Belgium)
-- orcid (optional): [0009-0002-0830-3279](https://orcid.org/0009-0002-0830-3279)
+- orcid (optional): 0009-0002-0830-3279
 - bio (optional): 
 - website (optional):
 
@@ -120,6 +120,69 @@ If you want to add new contributions, you do not need to re-add all your previou
 - email (optional): ben.dichter@catalystneuro.com
 - github (optional): bendichter
 - affiliation (optional): CatalystNeuro
-- orcid (optional): [0000-0001-5725-6910](https://orcid.org/0000-0001-5725-6910)
+- orcid (optional): 0000-0001-5725-6910
 - bio (optional): 
 - website (optional): https://bendichter.com/
+
+###
+- name: Viviana Siless
+- contributions:  doc
+- email (optional): 
+- github (optional): 
+- affiliation (optional): 
+- orcid (optional): 
+- bio (optional): 
+- website (optional): 
+
+###
+- name: Samuel Guay
+- contributions:  doc
+- email (optional): samuel.guay@umontreal.ca
+- github (optional): SamGuay
+- affiliation (optional): Université de Montréal, Montreal, Québec, CA 
+- orcid (optional): 0000-0001-6990-839X
+- bio (optional): 
+- website (optional): 
+
+
+###
+- name:
+- contributions: 
+- email (optional): 
+- github (optional): 
+- affiliation (optional): 
+- orcid (optional): 
+- bio (optional): 
+- website (optional): 
+
+###
+- name:
+- contributions: 
+- email (optional): 
+- github (optional): 
+- affiliation (optional): 
+- orcid (optional): 
+- bio (optional): 
+- website (optional): 
+
+
+###
+- name:
+- contributions: 
+- email (optional): 
+- github (optional): 
+- affiliation (optional): 
+- orcid (optional): 
+- bio (optional): 
+- website (optional): 
+
+
+###
+- name:
+- contributions: 
+- email (optional): 
+- github (optional): 
+- affiliation (optional): 
+- orcid (optional): 
+- bio (optional): 
+- website (optional): 
