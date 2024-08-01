@@ -146,9 +146,9 @@ If you want to add new contributions, you do not need to re-add all your previou
 
 
 ###
-- name:
-- contributions: 
-- email (optional): 
+- name: Arianna Sala
+- contributions: doc
+- email (optional): arianna.sala@uliege.be
 - github (optional): 
 - affiliation (optional): 
 - orcid (optional): 
