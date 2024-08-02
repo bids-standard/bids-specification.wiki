@@ -127,9 +127,9 @@ If you want to add new contributions, you do not need to re-add all your previou
 ###
 - name: Viviana Siless
 - contributions:  doc
-- email (optional): 
+- email (optional): viviana.siless@utdt.edu
 - github (optional): 
-- affiliation (optional): 
+- affiliation (optional): Business School, Universidad Torcuato di Tella
 - orcid (optional): 
 - bio (optional): 
 - website (optional): 
@@ -150,10 +150,10 @@ If you want to add new contributions, you do not need to re-add all your previou
 - contributions: doc
 - email (optional): arianna.sala@uliege.be
 - github (optional): 
-- affiliation (optional): 
-- orcid (optional): 
+- affiliation (optional): université de Liège, Belgium
+- orcid (optional): 0000-0001-8121-0891
 - bio (optional): 
-- website (optional): 
+- website (optional): https://www.coma.uliege.be/people/arianna-sala/
 
 ###
 - name:
