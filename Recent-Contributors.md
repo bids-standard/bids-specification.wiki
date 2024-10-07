@@ -95,14 +95,12 @@ If you want to add new contributions, you do not need to re-add all your previou
 ## New contributors
 
 ###
-- name:
-- contributions: 
-- email (optional): 
-- github (optional): 
-- affiliation (optional): 
-- orcid (optional): 
-- bio (optional): 
-- website (optional): 
+- name: Monique Denissen
+- contributions: 📖
+- email (optional): monique.denissen@plus.ac.at
+- github (optional): monique2208
+- affiliation (optional): Paris Lodron Universität Salzburg
+- orcid (optional): 0000-0002-7120-1075
 
 
 ###
