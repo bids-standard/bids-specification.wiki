@@ -96,7 +96,7 @@ If you want to add new contributions, you do not need to re-add all your previou
 
 ###
 - name: Monique Denissen
-- contributions: 📖
+- contributions: doc
 - email (optional): monique.denissen@plus.ac.at
 - github (optional): monique2208
 - affiliation (optional): Paris Lodron Universität Salzburg
@@ -105,7 +105,7 @@ If you want to add new contributions, you do not need to re-add all your previou
 
 ###
 - name: Seyed Yahya Shirazi
-- contributions: 
+- contributions: doc, ideas
 - email (optional): shirazi@ieee.org  
 - github (optional): neuromechanist 
 - affiliation (optional):  Swartz Center for Computational Neuroscience, Institute for Neural Computation, University of California San Diego
@@ -113,13 +113,61 @@ If you want to add new contributions, you do not need to re-add all your previou
 - bio (optional): 
 - website (optional): http://neuromechanist.github.io/
 
+###
+- name: Dora Hermes
+- email (optional): dorahermes@gmail.com
 
 ###
-- name:
-- contributions: 
-- email (optional): 
-- github (optional): 
-- affiliation (optional): 
-- orcid (optional): 
-- bio (optional): 
-- website (optional): 
+- name: Franco Pestilli
+- email (optional): pestilli@utexas.edu
+
+###
+- name: Anthony Galassi
+- email (optional): anthony.galassi@nih.gov
+
+###
+- name: James Kent
+- email (optional): jamesdkent21@gmail.com
+
+###
+- name: Marta Bortoletto
+- email (optional): marta.bortoletto@cognitiveneuroscience.it
+
+###
+- name: Carlo Miniussi
+- email (optional): carlo.miniussi@unitn.it
+
+###
+- name: Vittorio Iacovella
+- email (optional): vittorio.iacovella@unitn.it
+
+###
+- name: Giacomo Bertazzoli
+- email (optional): giacomo.bertazzoli@unitn.it
+
+###
+- name: Sebastian Urchs
+- email (optional): sebastian.urchs@gmail.com
+
+###
+- name: Balint Kincses
+- email (optional): balint.kincses@uk-essen.de
+
+###
+- name: Giuseppe Gallitto
+- email (optional): giuseppe.gallitto@uk-essen.de
+
+###
+- name: Filip Szczepankiewicz
+- email (optional): filip.szczepankiewicz@med.lu.se
+
+### 
+- name: James Gholam
+- email (optional): GholamJA@cardiff.ac.uk
+
+### 
+- name: Camille Maumet
+- email (optional): camille.maumet@inria.fr
+
+
+
