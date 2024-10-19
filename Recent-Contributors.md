@@ -193,3 +193,15 @@ Graham.Searle@invicro.co.uk
 ###
 - name: Dejan Draschkow
 - email (optional): dejan.draschow@psy.ox.ac.uk
+
+###
+- name: Jean-Charles Mariani
+- email (optional): jean-charles.mariani@cri-paris.org
+
+###
+- name: Samuel Diebolt
+- email (optional): samuel.diebolt@iconeus.com
+
+###
+- name: Thomas Deffieux
+- email (optional): thomas.deffieux@inserm.fr
