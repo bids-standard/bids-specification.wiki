@@ -205,3 +205,7 @@ Graham.Searle@invicro.co.uk
 ###
 - name: Thomas Deffieux
 - email (optional): thomas.deffieux@inserm.fr
+
+###
+- name: Taylor Salo
+- email (optional): tsalo90@gmail.com
