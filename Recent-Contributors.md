@@ -104,14 +104,14 @@ If you want to add new contributions, you do not need to re-add all your previou
 
 
 ###
-- name:
+- name: Seyed Yahya Shirazi
 - contributions: 
-- email (optional): 
-- github (optional): 
-- affiliation (optional): 
-- orcid (optional): 
+- email (optional): shirazi@ieee.org  
+- github (optional): neuromechanist 
+- affiliation (optional):  Swartz Center for Computational Neuroscience, Institute for Neural Computation, University of California San Diego
+- orcid (optional): 0000-0001-5557-259X
 - bio (optional): 
-- website (optional): 
+- website (optional): http://neuromechanist.github.io/
 
 
 ###
