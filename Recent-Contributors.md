@@ -169,5 +169,27 @@ If you want to add new contributions, you do not need to re-add all your previou
 - name: Camille Maumet
 - email (optional): camille.maumet@inria.fr
 
+###
+- name: Hugo Boniface
+- email (optional): hugoboniface@gmail.com
+
+###
+- name: Melanie Ganz-Benjaminsen
+- email (optional): melanie.ganz@nru.dk
 
 
+###
+- name: Graham Searle
+Graham.Searle@invicro.co.uk
+
+###
+- name: Julia Guiomar Niso Galán
+- email (optional): guiomar.niso@ctb.upm.es
+
+###
+- name: Mainak Jas
+- email (optional): mainakjas@gmail.com
+
+###
+- name: Dejan Draschkow
+- email (optional): dejan.draschow@psy.ox.ac.uk
