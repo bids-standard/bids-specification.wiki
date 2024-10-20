@@ -95,7 +95,13 @@ If you want to add new contributions, you do not need to re-add all your previou
 ## New contributors
 
 ###
-- name: Sebastian Urchs
-- email (optional): sebastian.urchs@gmail.com
+- name:
+- contributions: 
+- email (optional): 
+- github (optional): 
+- affiliation (optional): 
+- orcid (optional): 
+- bio (optional): 
+- website (optional): 
 
 
