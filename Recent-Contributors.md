@@ -95,6 +95,16 @@ If you want to add new contributions, you do not need to re-add all your previou
 ## New contributors
 
 ###
+- name: Paul Wighton
+- contributions: 📖
+- email (optional): Paul.Wighton@gmail.com
+- github (optional): pwighton
+- affiliation (optional): Martinos Center @ MGH
+- orcid (optional): 0000-0002-6787-3856
+- bio (optional): 
+- website (optional): 
+
+###
 - name:
 - contributions: 
 - email (optional): 
