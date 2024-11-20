@@ -94,7 +94,7 @@ If you want to add new contributions, you do not need to re-add all your previou
 
 ## New contributors
 
-###
+### 1
 - name: Paul Wighton
 - contributions: 📖
 - email (optional): Paul.Wighton@gmail.com
@@ -104,7 +104,17 @@ If you want to add new contributions, you do not need to re-add all your previou
 - bio (optional): 
 - website (optional): 
 
-###
+### 2
+- name: Thomas Wachtler
+- contributions: 📖👀📢
+- email (optional): wachtler@bio.lmu.de
+- github (optional): twachtler
+- affiliation (optional): LMU Munich
+- orcid (optional): 0000-0003-2015-6590
+- bio (optional): 
+- website (optional): 
+
+### 3
 - name:
 - contributions: 
 - email (optional): 
@@ -113,5 +123,4 @@ If you want to add new contributions, you do not need to re-add all your previou
 - orcid (optional): 
 - bio (optional): 
 - website (optional): 
-
 
