@@ -115,6 +115,16 @@ If you want to add new contributions, you do not need to re-add all your previou
 - website (optional): 
 
 ### 3
+- name: Reema Gupta
+- contributions: 💬📖🔣🚧
+- email (optional): reema.gupta@lmu.de
+- github (optional): ree-gupta
+- affiliation (optional): LMU, Munich
+- orcid (optional): 0000-0003-4509-6969
+- bio (optional): 
+- website (optional): 
+
+### 4
 - name:
 - contributions: 
 - email (optional): 
