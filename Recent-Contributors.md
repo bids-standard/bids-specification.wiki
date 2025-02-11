@@ -125,11 +125,11 @@ If you want to add new contributions, you do not need to re-add all your previou
 - website (optional): 
 
 ### 4
-- name:
-- contributions: 
-- email (optional): 
-- github (optional): 
-- affiliation (optional): 
+- name: Mary Miedema
+- contributions: 📖
+- email (optional): mary.miedema@mail.mcgill.ca
+- github (optional): m-miedema
+- affiliation (optional): McGill University, Canada
 - orcid (optional): 
 - bio (optional): 
 - website (optional): 
