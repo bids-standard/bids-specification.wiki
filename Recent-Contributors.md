@@ -144,3 +144,13 @@ If you want to add new contributions, you do not need to re-add all your previou
 - bio (optional): 
 - website (optional):  
 
+### 6
+- name: Shiyu Wang
+- contributions: 📖
+- email (optional): shiyu.wang.1@vanderbilt.edu
+- github (optional): ShiyuBelleWang
+- affiliation (optional): Vanderbilt University, USA
+- orcid (optional): 
+- bio (optional): 
+- website (optional): 
+
