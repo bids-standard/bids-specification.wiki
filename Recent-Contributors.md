@@ -154,3 +154,14 @@ If you want to add new contributions, you do not need to re-add all your previou
 - bio (optional): 
 - website (optional): 
 
+### 7
+- name: Marie-Eve Picard
+- contributions: 📖
+- email (optional): marie-eve.picard.2@umontreal.ca
+- github (optional): me-pic
+- affiliation (optional): Université de Montréal, Canada
+- orcid (optional): 0009-0001-2412-7829
+- bio (optional): 
+- website (optional):  
+
+
