@@ -164,4 +164,12 @@ If you want to add new contributions, you do not need to re-add all your previou
 - bio (optional): 
 - website (optional):  
 
-
+### 8
+- name: Stefano Moia
+- contributions: 📖
+- email (optional): s.moia.research@gmail.com
+- github (optional): smoia
+- affiliation (optional): Maastricht University
+- orcid (optional): 0000-0002-2553-3327
+- bio (optional): 
+- website (optional): 
