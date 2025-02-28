@@ -173,3 +173,13 @@ If you want to add new contributions, you do not need to re-add all your previou
 - orcid (optional): 0000-0002-2553-3327
 - bio (optional): 
 - website (optional): 
+
+### 9
+- name: Isaac To
+- contributions: 📖💻
+- email (optional):
+- github (optional): candleindark
+- affiliation (optional): Center for Open Neuroscience at Dartmouth College
+- orcid (optional): 0000-0002-4740-0824
+- bio (optional): 
+- website (optional): 
