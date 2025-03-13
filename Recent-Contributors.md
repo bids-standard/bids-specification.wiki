@@ -183,3 +183,13 @@ If you want to add new contributions, you do not need to re-add all your previou
 - orcid (optional): 0000-0002-4740-0824
 - bio (optional): 
 - website (optional): 
+
+### 10
+- name: Julia-Katharina Pfarr
+- contributions: 📖🔧🔣🚧  
+- email (optional): juliakatharina.pfarr@gmail.com
+- github (optional): julia-pfarr
+- affiliation (optional): McGill University
+- orcid (optional): 0000-0003-1450-6005
+- bio (optional): 
+- website (optional): 
