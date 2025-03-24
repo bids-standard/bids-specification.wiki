@@ -193,3 +193,13 @@ If you want to add new contributions, you do not need to re-add all your previou
 - orcid (optional): 0000-0003-1450-6005
 - bio (optional): 
 - website (optional): 
+
+### 11
+- name: Daniel McCloy
+- contributions: 📖
+- email (optional):
+- github (optional): drammock
+- affiliation (optional): University of Washington
+- orcid (optional): 0000-0002-7572-3241
+- bio (optional): 
+- website (optional): https://dan.mccloy.info
