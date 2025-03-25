@@ -203,3 +203,13 @@ If you want to add new contributions, you do not need to re-add all your previou
 - orcid (optional): 0000-0002-7572-3241
 - bio (optional): 
 - website (optional): https://dan.mccloy.info
+
+### 12
+- name: Qian Chu
+- contributions: 📖
+- email (optional): qianchu99@gmail.com
+- github (optional): qian-chu
+- affiliation (optional): Max Planck - University of Toronto Centre for Neural Science and Technology
+- orcid (optional): 0000-0003-2308-6102
+- bio (optional): 
+- website (optional): https://qian-chu.github.io/
