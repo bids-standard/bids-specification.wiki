@@ -213,3 +213,13 @@ If you want to add new contributions, you do not need to re-add all your previou
 - orcid (optional): 0000-0003-2308-6102
 - bio (optional): 
 - website (optional): https://qian-chu.github.io/
+
+### 13
+- name: Boris Clénet
+- contributions: 
+- email (optional): 📖🔣
+- github (optional): bclenet
+- affiliation (optional): Univ Rennes, Inria, CNRS, Inserm
+- orcid (optional): 0009-0006-7727-5100
+- bio (optional): 
+- website (optional): 
