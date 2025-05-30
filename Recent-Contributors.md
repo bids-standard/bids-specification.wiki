@@ -223,3 +223,43 @@ If you want to add new contributions, you do not need to re-add all your previou
 - orcid (optional): 0009-0006-7727-5100
 - bio (optional): 
 - website (optional): 
+
+### 14
+- name: Arshitha Basavaraj
+- contributions: 🔣
+- email (optional): arshitha.basavaraj@iiitb.ac.in
+- github (optional): 
+- affiliation (optional): International Institute of Information Technology Bangalore
+- orcid (optional): 
+- bio (optional): Research Scientist
+- website (optional): 
+
+### 15
+- name: Eric A. Earl
+- contributions: 🔣📝🖋📋📆👀📢
+- email (optional): 
+- github (optional): 
+- affiliation (optional): 
+- orcid (optional): 
+- bio (optional): 
+- website (optional): 
+
+### 16
+- name: Sebastian Urchs
+- contributions: 📖🔣
+- email (optional): sebastian.urchs@mcgill.ca
+- github (optional): surchs
+- affiliation (optional): McGill University
+- orcid (optional): 0000-0001-5504-8579
+- bio (optional): Scientific Software Developer
+- website (optional): https://neurodatascience.github.io/
+
+### 17
+- name: Samuel Guay
+- contributions: 🔣
+- email (optional): 
+- github (optional): 
+- affiliation (optional): 
+- orcid (optional): 
+- bio (optional): 
+- website (optional): 
