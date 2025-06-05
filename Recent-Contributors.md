@@ -263,3 +263,13 @@ If you want to add new contributions, you do not need to re-add all your previou
 - orcid (optional): 
 - bio (optional): 
 - website (optional): 
+
+### 18
+- name: Cody Baker
+- contributions: 🔧💻
+- email (optional): 
+- github (optional): CodyCBakerPhD
+- affiliation (optional): Dartmouth College, Center for Open Neuroscience
+- orcid (optional): 0000-0002-0829-4790
+- bio (optional): 
+- website (optional): codycbakerphd.com
