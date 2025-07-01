@@ -273,3 +273,13 @@ If you want to add new contributions, you do not need to re-add all your previou
 - orcid (optional): 0000-0002-0829-4790
 - bio (optional): 
 - website (optional): codycbakerphd.com
+
+###19
+- name: Peyman Najafi
+- contributions: :computer::art::book::symbols::wrench:
+- email (optional): peyman.najafi@cnrs.fr
+- github (optional): https://github.com/Peyman-N
+- affiliation (optional): CNRS, Paris-Saclay University
+- orcid (optional): https://orcid.org/0000-0003-1746-3995
+- bio (optional): 
+- website (optional): 
