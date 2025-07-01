@@ -1,8 +1,1 @@
-- name: Peyman Najafi
-- contributions: :computer::art::book::symbols::wrench:
-- email (optional): peyman.najafi@cnrs.fr
-- github (optional): https://github.com/Peyman-N
-- affiliation (optional): CNRS, Paris-Saclay University
-- orcid (optional): https://orcid.org/0000-0003-1746-3995
-- bio (optional): 
-- website (optional): 
+ 
