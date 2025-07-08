@@ -282,4 +282,14 @@ If you want to add new contributions, you do not need to re-add all your previou
 - affiliation (optional): CNRS, Paris-Saclay University
 - orcid (optional): https://orcid.org/0000-0003-1746-3995
 - bio (optional): 
-- website (optional): 
+- website (optional):
+
+### 20
+- name: Seyed Yahya Shirazi
+- contributions: 🚧🤔💡📖💻
+- email (optional): shirazi@ieee.org
+- github (optional): https://github.com/neuromechanist
+- affiliation (optional): Swartz Center for Computational Neuroscience, UC San Diego
+- orcid (optional): 0000-0001-5557-259X
+- bio (optional):
+- website (optional): https://neuromechanist.github.io
