@@ -286,7 +286,7 @@ If you want to add new contributions, you do not need to re-add all your previou
 
 ### 20
 - name: Seyed Yahya Shirazi
-- contributions: 🚧🤔💡📖💻
+- contributions: 🚧🤔📖💻🔣💬✅📹📝
 - email (optional): shirazi@ieee.org
 - github (optional): https://github.com/neuromechanist
 - affiliation (optional): Swartz Center for Computational Neuroscience, UC San Diego
