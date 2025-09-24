@@ -293,3 +293,13 @@ If you want to add new contributions, you do not need to re-add all your previou
 - orcid (optional): 0000-0001-5557-259X
 - bio (optional):
 - website (optional): https://neuromechanist.github.io
+
+### 21
+- name: Dan Brady
+- contributions: 💻⚠️
+- email (optional): daniel.brady@sheffield.ac.uk
+- github (optional): https://github.com/ubdbra001
+- affiliation (optional): Research Software Engineering Team, University of Sheffield
+- orcid (optional): https://orcid.org/0000-0003-4671-0676
+- bio (optional): 
+- website (optional): 
