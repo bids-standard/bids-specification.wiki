@@ -1,8 +1,0 @@
- - name: Mark Mikkelsen
-- contributions: 📖🔣👀
-- email (optional): mam4041@med.cornell.edu
-- github (optional): markmikkelsen
-- affiliation (optional): Weill Cornell Medicine
-- orcid (optional): 0000-0002-0349-3782
-- bio (optional): 
-- website (optional): 
