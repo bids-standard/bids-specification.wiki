@@ -216,8 +216,8 @@ If you want to add new contributions, you do not need to re-add all your previou
 
 ### 13
 - name: Boris Clénet
-- contributions: 
-- email (optional): 📖🔣
+- contributions: 📖🔣
+- email (optional): 
 - github (optional): bclenet
 - affiliation (optional): Univ Rennes, Inria, CNRS, Inserm
 - orcid (optional): 0009-0006-7727-5100
@@ -276,7 +276,7 @@ If you want to add new contributions, you do not need to re-add all your previou
 
 ### 19
 - name: Peyman Najafi
-- contributions: :computer::art::book::symbols::wrench:
+- contributions: 💻🎨📖🔣🔧
 - email (optional): peyman.najafi@cnrs.fr
 - github (optional): https://github.com/Peyman-N
 - affiliation (optional): CNRS, Paris-Saclay University
