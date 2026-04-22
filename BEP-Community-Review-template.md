@@ -47,6 +47,14 @@ Where possible, propose the specific text you would like to see added or removed
 
 For minor issues, such as typos, feel free to make code suggestions only, using the [suggest feature](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/commenting-on-a-pull-request#adding-comments-to-a-pull-request) on the [BEP{NUMBER} pull request](https://github.com/bids-standard/bids-specification/pull/{PR}/files). These suggestions may be accepted or rejected without discussion, so *do not* make substantial proposals in this way.
 
+## Hands-on testing
+
+We strongly encourage reviewers to try the proposed specification against their own data and/or tooling, as practical experience often surfaces issues that are not apparent from reading the spec alone. If you have existing datasets that fall within the scope of this BEP, please attempt to organize (a subset of) them according to the draft, and report any ambiguities, friction points, or missing fields as threads in this discussion. Similarly, if you maintain tools that produce or consume BIDS data in this domain, consider prototyping support against the draft and sharing your findings. To validate a candidate dataset against the schema associated with this PR (rather than the released schema), pass the PR-specific schema URL to `bids-validator`, e.g.:
+
+    bids-validator --schema https://bids-specification--{PR}.org.readthedocs.build/en/{PR}/schema.json [options] [path]
+
+Reports of successful validation on real-world data are as valuable as reports of failures — both help the BEP leads gauge readiness for merging.
+
 ## Finalization
 
 Once the review period is finished, the BEP leads and maintainers will consider the entire discussion, identify outstanding points to be resolved, and work toward finalizing the BEP. Community members may be asked to participate in this process to provide the necessary expertise.
