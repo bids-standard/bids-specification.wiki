@@ -313,3 +313,13 @@ If you want to add new contributions, you do not need to re-add all your previou
 - orcid (optional): 0000-0002-0349-3782
 - bio (optional): 
 - website (optional): 
+
+### 22
+- name: Patrick Sadil
+- contributions: 🐛
+- email (optional): psadil1@jh.edu
+- github (optional): psadil
+- affiliation (optional): Johns Hopkins University
+- orcid (optional): 0000-0003-4141-1343
+- bio (optional): 
+- website (optional): https://psadil.github.io/psadil
