@@ -323,3 +323,13 @@ If you want to add new contributions, you do not need to re-add all your previou
 - orcid (optional): 0000-0003-4141-1343
 - bio (optional): 
 - website (optional): https://psadil.github.io/psadil
+
+### 24
+- name: Fabricio Cravo
+- contributions: 🚧💻
+- email (optional): 
+- github (optional): fabriciocravo
+- affiliation (optional): Northeastern University
+- orcid (optional): 0009-0005-8351-7156
+- bio (optional): 
+- website (optional): https://fabriciocravo.github.io/
