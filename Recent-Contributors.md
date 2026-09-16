@@ -333,3 +333,13 @@ If you want to add new contributions, you do not need to re-add all your previou
 - orcid (optional): 0009-0005-8351-7156
 - bio (optional): 
 - website (optional): https://fabriciocravo.github.io/
+
+### 25
+- name: Morgan Montoya
+- contributions: 💬🤔
+- email (optional): montoya.morgan@mayo.edu
+- github (optional): MorgNMont
+- affiliation (optional): Mayo Clinic
+- orcid (optional): [0000-0003-0312-7624](https://orcid.org/0000-0003-0312-7624)
+- bio (optional): 
+- website (optional): 
